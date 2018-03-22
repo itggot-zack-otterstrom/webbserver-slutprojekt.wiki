@@ -9,7 +9,6 @@ Det som var svårast idag var att veta var man ska begränsa sig. Vissa funktion
 ### Vad ska jag göra?
 Nästa gång ska jag börja med att skissa på översiktliga vyer på webben. 
 
-
 ## 22-03-2018 10:37
 
 ### Vad har jag gjort?
