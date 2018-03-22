@@ -1,0 +1,22 @@
+# Utvecklingsdagbok
+
+## 15-03-2018 10:48
+
+### Vad har jag gjort?
+Idag har jag skapat min idé. Det är en webbshop som heter Desic för dekorationsdesigners som ger möjlighet för konsumenter att köpa varor och (möjligtvis) designers att publicera varor. Jag har skrivit upp funktioner som ska vara med på sidan, projektbeskrivning och börjat skriva vas som behövs finnas med på databasen. 
+### Vad var svårt?
+Det som var svårast idag var att veta var man ska begränsa sig. Vissa funktioner hade varigt bra att ha med men kommer kräva otroligt mycket tid för min del att utveckla. 
+### Vad ska jag göra?
+Nästa gång ska jag börja med att skissa på översiktliga vyer på webben. 
+
+
+## 22-03-2018 10:37
+
+### Vad har jag gjort?
+Idag har jag fortsatt med att skissa på vyerna. Jag har inte blivit helt klar med dem eftersom jag har fått göra annat emellanåt som att forka till rätt projekt och utöka databasen för att kunna få all information till sidan. 
+
+### Vad var svårt?
+Det som var svårt idag var att lista ut hur jag skulle forka rätt eftersom det går inte att forka två gånger till sammma projekt. Jag fick göra om lite grejer för att allt skulle bli rätt i Github. Dessutom så var det svårt att komma fram till allt som ska finnas på sidan eftersom jag har en begränsad tid att genomföra projektet. Det var alltså svårt när man skulle begränsa sig. 
+
+### Vad ska jag göra?
+Nästa gång ska jag fortsätta att skissa på vyerna.
