@@ -9,6 +9,7 @@ Det som var svårast idag var att veta var man ska begränsa sig. Vissa funktion
 ### Vad ska jag göra?
 Nästa gång ska jag börja med att skissa på översiktliga vyer på webben. 
 
+
 ## 22-03-2018 10:37
 
 ### Vad har jag gjort?
@@ -19,3 +20,15 @@ Det som var svårt idag var att lista ut hur jag skulle forka rätt eftersom det
 
 ### Vad ska jag göra?
 Nästa gång ska jag fortsätta att skissa på vyerna.
+
+
+## 29-03-2018 10:50
+
+### Vad har jag gjort?
+Idag har jag fortsatt med skisserna och nästan blivit helt klar med dessa. Jag har dessutom gjort klart ett ER-diagram för webbsidan. 
+
+### Vad var svårt?
+Vad som var svårt idag var att kunna få fram ER-diagrammet korrekt. Jag tog hjälp av lärarna för att komma fram till vad som bör vara med vilket resulterade liten ändring på webbsidan. 
+
+### Vad ska jag göra?
+Nästa gång ska jag göra klart vyerna och sekvensdiagrammet för att kunna skicka in projektbeskrivningen. 
