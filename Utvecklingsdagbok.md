@@ -32,3 +32,15 @@ Vad som var svårt idag var att kunna få fram ER-diagrammet korrekt. Jag tog hj
 
 ### Vad ska jag göra?
 Nästa gång ska jag göra klart vyerna och sekvensdiagrammet för att kunna skicka in projektbeskrivningen. 
+
+
+## 12-04-2018 10:40
+
+### Vad har jag gjort?
+Idag har jag gjort klart skisserna, sekvensdiagrammet och mapp- och filstruktur och skickat in dessa. Dessutom så har jag skapat filstrukturen och börjat koda. 
+
+### Vad var svårt?
+Vad som var svårt idag var att koda grejer som jag inte har gjort innan. För att kunna lösa detta problemet så söker jag upp lösningar på www.w3schools.com och YouTube.
+
+### Vad ska jag göra?
+Nästa gång ska jag göra loggan till webbsidan och fortsätta koda. 
