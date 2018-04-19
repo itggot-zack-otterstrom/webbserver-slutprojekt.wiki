@@ -44,3 +44,15 @@ Vad som var svårt idag var att koda grejer som jag inte har gjort innan. För a
 
 ### Vad ska jag göra?
 Nästa gång ska jag göra loggan till webbsidan och fortsätta koda. 
+
+
+## 19-04-2018 10:48
+
+### Vad har jag gjort?
+Idag har jag kodat klart layouten på första sidan. Dessutom har jag skalat av projektet och prioriterar det som faktiskt betygsätts. Det som kommer betygsättas gör jag först, utan att ta hänsyn till webbsidans funktionalitet (webbsidans går kanske inte att genomföra som att betala eller se sin order). Dessutom har jag gjort loggan och placerat in den i webbsidan. 
+
+### Vad var svårt?
+Vad som var svårt idag var att koda grejer som jag inte har gjort innan. För att kunna lösa detta problemet så fick jag hjälp av läraren. Ett av dessa problem var att använda sig av ett gem som inte ville fungera korrekt. 
+
+### Vad ska jag göra?
+Nästa gång ska jag fortsätta koda på inloggningen som blir i början. 
