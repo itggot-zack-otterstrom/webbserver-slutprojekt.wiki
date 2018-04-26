@@ -56,3 +56,15 @@ Vad som var svårt idag var att koda grejer som jag inte har gjort innan. För a
 
 ### Vad ska jag göra?
 Nästa gång ska jag fortsätta koda på inloggningen som blir i början. 
+
+
+## 26-04-2018 10:47
+
+### Vad har jag gjort?
+Idag har jag kodat klart inloggningen så att den fungerar. Behöver däremot kolla om den är säker. Den hashar och saltar men behöver kolla om injektioner är möjliga. Jag har gjort dynamiska routes som ger än så länge korrekt information men jag har många till många relation kvar att lägga in på vyerna. 
+
+### Vad var svårt?
+Vad som var svårt idag var att koda grejer som jag inte är van vid sen innan. Jag googlade runt lite och fick hjälp av andra för att komma framåt. Jag fick då reda på att jag kan göra många till många relationer mycket enklare. 
+
+### Vad ska jag göra?
+Nästa gång ska jag fortsätta koda på många till många relationer (en designer kan ha flera produkter och en produkt kan ha flera designers)
