@@ -68,3 +68,15 @@ Vad som var svårt idag var att koda grejer som jag inte är van vid sen innan. 
 
 ### Vad ska jag göra?
 Nästa gång ska jag fortsätta koda på många till många relationer (en designer kan ha flera produkter och en produkt kan ha flera designers)
+
+
+## 03-05-2018 15:25
+
+### Vad har jag gjort?
+Idag har jag kodat klart många till många relationen och gjort att man med inloggning lagrar sessioner som man kan använda sig av när man är inloggad. När man är inloggad kan man se vyerna och så kan man ändra sitt användarnamn. 
+
+### Vad var svårt?
+Vad som var svårt idag var att koda grejer som jag inte är van vid sen innan. Jag tog hjälp av filmer från youtube och w3schools för att se hur jag ska göra. 
+
+### Vad kunde jag göra mer?
+Hur jag kunde utvecklat webbsidan är genom att följa min planering mer. I och med att jag la halva av den tilldelade tiden på projektet på planering (mestadels vyer) som inte är det viktigaste och CSS koden om inte ens betygsätt så kunde jag inte fullfölja min planering fullt ut. 
